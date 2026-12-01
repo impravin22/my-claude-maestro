@@ -270,7 +270,8 @@ my-claude-maestro/
 │   ├── 2026-08-24-i-have-adhd-evaluation.md   # peer output-mode; nothing to adopt, redundant with caveman + Progress Protocol
 │   ├── 2026-10-06-token-efficiency-audit.md   # evidence behind the v1.17.0 lean skill and role-based routing
 │   ├── 2026-10-06-on-demand-domain-packs.md   # why v1.18.0 loads switched-off packs from disk
-│   └── 2026-10-15-viewsonic-uiux-bundle.md   # v1.19.0: the bundled ViewSonic skill, its provenance and sync (hardened in v1.20.0)
+│   ├── 2026-10-15-viewsonic-uiux-bundle.md   # v1.19.0: the bundled ViewSonic skill, its provenance and sync (hardened in v1.20.0)
+│   └── 2026-12-01-claude-code-five-pages-evaluation.md   # v1.21.0: five ideas adopted first-party, the rest rejected with reasons
 ├── install.sh          # companion ecosystem installer
 ├── CONTRIBUTING.md     # dev setup + the rules CI enforces
 ├── SECURITY.md         # private vulnerability reporting
