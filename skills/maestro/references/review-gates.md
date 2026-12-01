@@ -10,6 +10,17 @@ Read this at Step 8.5, and again at Step 10 once the PR exists. `SKILL.md` names
 
 **Why a separate step.** Step 8 proves correctness (tests, types, lint). Step 10 reviews the opened PR. Neither covers the local window before the push, where a focused diff review prevents a predictable bot rework cycle. It is the cheapest place to catch maintainability and security issues.
 
+### Blast radius
+
+Before dispatching, on the real diff rather than the plan:
+
+1. List each changed function, export, schema, config key and agent instruction, and find its callers and readers by search, never from memory.
+2. Rank each one, taking the higher rank when two fit and High when none does. **Low:** no outside callers, and tests or a lint cover it. **Medium:** outside callers or no cover, and a plain revert undoes it. **High:** a public interface, stored data, a shared dependency, auth, or agent instructions or config.
+3. Medium names its revert path, and every High is listed, in the PR description. Give the reviewers the list of callers, not the ranking, so their read stays independent.
+
+- **Every rank is reviewed.** Every rank goes on to the dispatch below.
+- **High stops for the user.** A high-risk change that neither the user's request nor a plan the user approved names (the interface, file or table): stop, tell the user, and wait for an explicit yes before Step 9; no answer is no. Record the approval in the ledger log.
+
 ### Dispatch
 
 All in **one message**, in parallel, each with an explicit model and effort:

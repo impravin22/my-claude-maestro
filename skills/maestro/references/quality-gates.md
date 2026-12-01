@@ -52,7 +52,7 @@ Skip when no frontend file changed or no dev server is running. If the server is
 - [ ] **Dev server running** — local dev server confirmed running before visual checks
 - [ ] **Affected routes render** — every changed/added route loads without console errors
 - [ ] **Interactive elements work** — buttons, forms, toggles, and navigation behave as expected
-- [ ] **Responsive behaviour** — verified at 375px (mobile), 768px (tablet), 1280px (desktop) if layout changed
+- [ ] **Responsive behaviour**: verified at 320px (reflow), 375px (mobile), 768px (tablet), 1280px (desktop) if layout changed
 - [ ] **Accessibility tree** — no missing labels, broken focus order, or absent ARIA attributes detected via Playwright
 - [ ] **Screenshots captured** — before/after screenshots taken for visually significant changes
 - [ ] **The UI/UX checklist's closing group ran**: the "Before Calling It Done" items in `uiux-checklist.md` (production build, both themes in a browser, an honest report of what ran and what was skipped)
@@ -60,6 +60,7 @@ Skip when no frontend file changed or no dev server is running. If the server is
 
 ## Pre-PR Review (Step 8.5)
 
+- [ ] **Blast radius ranked**: every changed interface traced to its callers by search; a high-risk change that neither the request nor an approved plan names stopped for an explicit yes
 - [ ] **Reviewers dispatched** — `code-reviewer` always; `security-reviewer` when the diff touches auth, input handling, DB queries, uploads, LLM calls, secrets, or PII; language reviewers for single-language diffs
 - [ ] **CRITICAL/HIGH clear** — both block Step 9; loop reviewers until clear
 - [ ] **MEDIUM handled** — fixed where practical, otherwise deferred with the reason recorded for the PR description

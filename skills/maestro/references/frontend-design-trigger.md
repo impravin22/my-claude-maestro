@@ -38,7 +38,7 @@ Read this before the substeps. When the project has a governing design system, t
 - **5a picks composition, never vocabulary.** Palette, type roles, radius, spacing, shadows and motion come from the system's tokens. The direction names the pattern, the hierarchy, the layout, and the token or component that serves each choice. It never proposes a new hex, `oklch()`, font family or duration. In 5a, the style-direction list, the "concrete tokens" palette line, the typography-pairing line ("specific families") and the motion language apply only to projects without a system; with one, typography and motion name the system's type roles and motion tokens.
 - **Every voice stays inside the system.** 5d (UI UX Pro Max) and the optional Taste and Transitions voices may suggest only the system's own tokens, roles and components. A suggestion for a new palette token, font pairing or spacing scale is a 5a ask to the user, never a refinement to apply.
 - **A missing value is an ask.** When no existing token fits, stop and ask the user: name the closest token, why it does not fit, and the value you would add. Never an arbitrary literal.
-- **5b is a local preview route, not a CDN prototype**, for any new-surface, redesign or style-refresh mockup (a new variant may still be a sketch or a Storybook story, per the artefact table). Build it with the system's real components (in Next.js, `app/preview/<ticket>/page.tsx`, outside any auth-wrapped layout, with a state switcher for hero, loading, empty and error, and one breakpoint). Keep `app/preview/` in `.gitignore` and delete the route once it is no longer needed. The Tailwind CDN prototype in the 5b artefact table is for projects without a system.
+- **5b is a local preview route, not a CDN prototype**, for any new-surface, redesign or style-refresh mockup (a new variant may still be a sketch or a Storybook story, per the artefact table). Build it with the system's real components (in Next.js, `app/preview/<ticket>/page.tsx`, outside any auth-wrapped layout, with a state switcher for hero, loading, empty, error and, where the surface completes an action, success, and one breakpoint). Keep `app/preview/` in `.gitignore` and delete the route once it is no longer needed. The Tailwind CDN prototype in the 5b artefact table is for projects without a system.
 - **The anti-template ban reads against composition.** Using the system's restyled components is required, not a template smell. The ban still catches a default layout, flat hierarchy, or a stock component library passed off as the system. Depth, glow and texture come only from the system's sanctioned effects.
 - **Both themes belong to the system.** Themes switch through tokens. A colour that needs a `dark:` variant means a token is missing, which is an ask, not a variant to add.
 
@@ -83,6 +83,9 @@ A short prose write-up that locks in all of:
 - Safe gray-on-white styling with one decorative accent colour
 - Dashboard-by-numbers: sidebar + uniform cards + generic charts with no point of view
 - Default font stacks used without a deliberate reason
+- Glows, gradient text, emoji as labels or icons, and all-caps labels with wide tracking, unless the direction put to the user at 5c names them or the project's design system sanctions them
+- A small label above every heading
+- Animation that never stops, loading indicators excepted
 
 **Required qualities** — output must demonstrate at least four:
 
@@ -121,6 +124,7 @@ A tangible thing the user can eyeball **before** any production code is written.
 - Loading state (skeleton or spinner)
 - Empty state (no data)
 - Error state (failure UI with the actual error copy that will be shown)
+- Success state, where the surface completes an action
 - At least one responsive breakpoint (mobile if the design changes between breakpoints)
 - Realistic copy from the actual product domain — **no lorem ipsum**
 
@@ -132,7 +136,7 @@ If the artefact is an HTML prototype, it must render in a browser without a buil
 - [ ] Are hover, focus, and active states drawn or specified — not implicit defaults?
 - [ ] Is hierarchy expressed through scale contrast rather than uniform emphasis?
 - [ ] Would this look believable in a real product screenshot, side-by-side with Linear, Vercel, Stripe?
-- [ ] Does at least one element break the predictable grid (asymmetry, overlap, sidecar, marquee, etc.)?
+- [ ] Does at least one element break the predictable grid (asymmetry, overlap, sidecar, a pinned column, etc.)?
 - [ ] If the artefact supports both themes, do both light and dark feel deliberate?
 
 If any of the first four checkboxes is "no", **regenerate the mockup before going to 5c**. Do not present a mockup that fails these checks. The point of the gate is to catch template output *before* the user sees it.

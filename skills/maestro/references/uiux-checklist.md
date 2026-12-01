@@ -41,6 +41,8 @@ Run this checklist against every frontend change. No exceptions; the last group 
 - [ ] **Error states**: every failure has a clear, actionable message with retry option where applicable; never a blank screen
 - [ ] **Empty states**: empty lists/tables show a helpful message and call-to-action, not just blank space
 - [ ] **Responsive breakpoints**: tested at mobile (375px), tablet (768px), and desktop (1280px) breakpoints
+- [ ] **Reflow**: no horizontal scrolling at 320px (WCAG 1.4.10), except content that needs two dimensions, such as data tables and maps
+- [ ] **Content edges**: zero, one and many items, long text, unbroken strings such as URLs, and missing images all hold the layout
 - [ ] **Client components**: `"use client"` directive added to all components using hooks, event handlers, or browser APIs
 - [ ] **ErrorBoundary**: wrap critical sections in ErrorBoundary; provide fallback UI
 - [ ] **Consistent patterns**: same UI pattern for same concept across the application (e.g., all delete actions use the same confirmation dialog)
