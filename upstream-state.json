@@ -1,0 +1,100 @@
+{
+  "social-media-skills": {
+    "release": "none",
+    "commit": "10ca79c0ec0be0f7654d19cd4f0c86b6fa6ed23b"
+  },
+  "context7": {
+    "release": "@upstash/context7-mcp@4.9.15",
+    "commit": "c06841ef69327d3007203e249266ce7597d96f79"
+  },
+  "lightrag": {
+    "release": "v1.5.9rc2",
+    "commit": "f01096a8b77c0e84aca00c59a65e01a3bd6843a6"
+  },
+  "claude-plugins-official": {
+    "release": "none",
+    "commit": "c9308d8f85c0dd11919e9c9620743e5246980241"
+  },
+  "leadership-skills": {
+    "release": "v0.9.0",
+    "commit": "70833a102144d4cf02f00d47ff5d9061b29e4a79"
+  },
+  "vercel-agent-skills": {
+    "release": "agent-skills-18e8440f8e9eebe072fe1617bf19af957e942a97",
+    "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97"
+  },
+  "pm-claude-skills": {
+    "release": "v91.0.0",
+    "commit": "f9cee40042d92508aa5812ecc6c1e8851db92b9b"
+  },
+  "everything-claude-code": {
+    "release": "v2.2.3",
+    "commit": "794513ac4b188d2bca645a9e44e258c89c8ba92e"
+  },
+  "marketing-skills": {
+    "release": "v2.14.64",
+    "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3"
+  },
+  "ui-ux-pro-max": {
+    "release": "v2.15.0",
+    "commit": "0e3b53b6ee21e4c5e7c2b8a0a2daf55238f98eb2"
+  },
+  "superpowers": {
+    "release": "v7.1.0",
+    "commit": "522986dabe61efd8bee711a6ffe30df679cf6195"
+  },
+  "anthropic-skills": {
+    "release": "none",
+    "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0"
+  },
+  "knowledge-work-plugins": {
+    "release": "none",
+    "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859"
+  },
+  "karpathy-skills": {
+    "release": "none",
+    "commit": "2c606141936f1eeef17fa3043a72095b4765b9c2"
+  },
+  "claude-code-skills": {
+    "release": "v2.14.20",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61"
+  },
+  "n8n-mcp": {
+    "release": "v2.108.0",
+    "commit": "35d8d6ab0f73d6e927846ac348e157b2a0a710aa"
+  },
+  "skillspector": {
+    "release": "v2.14.0",
+    "commit": "c41a67a6e4a1832d0af964e4880f3f930863f602"
+  },
+  "transitions": {
+    "release": "none",
+    "commit": "cb28b017e304859116f47d4758e429fe27b69ba7"
+  },
+  "pm-skills": {
+    "release": "v2.3.0",
+    "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef"
+  },
+  "taste-skill": {
+    "release": "v2.6.0",
+    "commit": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb"
+  },
+  "claude-mem": {
+    "release": "v17.14.1",
+    "commit": "91bb9d53e295d6556684516c89ffee75c5f50f43"
+  },
+  "voicemode": {
+    "release": "v9.2.1",
+    "commit": "bf86a0ec3fe578ff6695c03e70e26f75a6558559"
+  },
+  "caveman": {
+    "release": "v5.1.0",
+    "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97"
+  },
+  "playwright-mcp": {
+    "release": "v0.0.88",
+    "commit": "8725bb0ab6791d126c60561ba9c78b2782fe7779"
+  },
+  "pin_drift": "behind:3d0c4c3:f9cee40",
+  "last_sync": "2026-12-19T13:51:10Z"
+}
